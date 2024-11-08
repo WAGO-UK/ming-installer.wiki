@@ -66,7 +66,7 @@ docker run -d \
 -u root \
 --restart=unless-stopped \
 --name node-red \
--v node_red_user_data:/data 
+-v node_red_user_data:/data \
 nodered/node-red
 ```
 A command below downloads Node-RED latest image (if not present) and:<br>
